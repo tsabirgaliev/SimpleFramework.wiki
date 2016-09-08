@@ -6,7 +6,9 @@ Lab work code:
 
 * https://github.com/tsabirgaliev/SimpleFramework/archive/september_2_start.zip[Lab 1 (September 2)] +
   In this lab we create a simple web-application that uses `undertow.io` web-server to render a simple page.
-* Coming soon..
+* https://github.com/tsabirgaliev/SimpleFramework/archive/september_8_start.zip[Lab 2 (September 8)] +
+  In this lab we create a simple web-application that uses `undertow.io` web-server to render a simple page. +
+  Here is the finished version: https://github.com/tsabirgaliev/SimpleFramework/archive/september_8_finished.zip[Lab 2 finished (September 8)]
 
 == Homework
 
