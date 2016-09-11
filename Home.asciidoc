@@ -12,7 +12,8 @@ Lab work code:
 * https://github.com/tsabirgaliev/SimpleFramework/blob/september_9_finished/server/src/main/java/framework/FunctionalProgramming.java[Lab 3 (September 9)] +
   In this lab we solve easy programming exercises using _Functional-style_, Task #6 is left as exercise for you.
 * https://github.com/tsabirgaliev/SimpleFramework/archive/september_10_start.zip[Lab 4 (September 10)] +
-  In this lab we dynamically load classes from a jar and use them for application logic.
+  In this lab we dynamically load classes from a jar and use them for application logic. +
+  Here is the finished version: https://github.com/tsabirgaliev/SimpleFramework/archive/september_10_finished.zip[Lab 4 finished (September 10)]
 
 == Homework
 
