@@ -14,7 +14,7 @@ Lab work code:
 * https://github.com/tsabirgaliev/SimpleFramework/archive/september_10_start.zip[Lab 4 (September 10)] +
   In this lab we dynamically load classes from a jar and use them for application logic. +
   Here is the finished version: https://github.com/tsabirgaliev/SimpleFramework/archive/september_10_finished.zip[Lab 4 finished (September 10)]
-* https://github.com/tsabirgaliev/SimpleFramework/archive/september_10_finished.zip[Lab 5 (September 16)] +
+* https://github.com/tsabirgaliev/SimpleFramework/archive/september_16_start.zip[Lab 5 (September 16)] +
   In this lab we implement shared application scoped components. +
   Here is the finished version: https://github.com/tsabirgaliev/SimpleFramework/archive/september_16_finished.zip[Lab 5 finished (September 16)]
 
