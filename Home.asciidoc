@@ -28,4 +28,7 @@ Homework:
   https://github.com/tsabirgaliev/SimpleFramework/blob/homework_1/readme.adoc[Objectives] +
   https://github.com/tsabirgaliev/SimpleFramework/archive/homework_1.zip[Download]
 * Homework 2 +
-  Coming soon..
+  https://github.com/tsabirgaliev/SimpleFramework/blob/homework_2/readme.adoc[Objectives] +
+  https://github.com/tsabirgaliev/SimpleFramework/archive/homework_2.zip[Download]
+* Homework 3 +
+  Coming soon...
